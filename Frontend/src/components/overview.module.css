@@ -1,0 +1,101 @@
+.overviewPage {
+    background-color:rgb(184, 201, 119) ; 
+     padding:  48px ;  
+    height: 80vh;
+    width: 450px;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+.overview{
+    background-color: rgb(226, 238, 249);
+    text-align: center;
+     height: 120vh;
+     width: 100%;
+
+     display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+}
+
+
+
+.heading2{
+    color: #000;
+    font-size: 40px;
+    margin-bottom: 5px;
+    margin-top: 0px;
+}
+
+
+.heading1{
+    color: green;
+    font-size: 50px;
+    text-align: center;
+    /* margin-top: 50px; */
+}
+
+.chartContainer {
+  height: 400px; /* Try 300px or 350px if needed */
+  max-height: 60vh; /* Scales with screen size */
+  overflow: hidden;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .transaction-history-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f9fafb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.credit-card {
+  border-left: 5px solid #22c55e;
+}
+
+.debit-card {
+  border-left: 5px solid #ef4444;
+}
+
+.transaction-item {
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e5e7eb;
+} */
